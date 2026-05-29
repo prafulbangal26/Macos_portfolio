@@ -19,7 +19,7 @@ const useWindowsStore = create(
     closeWindow:(windowKey:any)=> 
         set((state:any)=>{
             const win = state.windows[windowKey];
-            win.isOpen = true;
+            win.isOpen = false;
             win.zIndex = INITIAL_Z_INDEX;
             win.data = null;
         }),
