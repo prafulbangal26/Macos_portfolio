@@ -27,7 +27,7 @@ const setupTextHover= (container:any,type: keyof typeof FONT_WEIGHT)=>{
     const { min, max, default: base } = FONT_WEIGHT[type];
 
     const animateLetter =(letter: any,weight: any,duration=0.25)=>{
-        console.log(letter);
+      
         return gsap.to(letter,{
             duration,
             ease:'power2.out',

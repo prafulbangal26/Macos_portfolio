@@ -1,4 +1,4 @@
-import { Welcome,Navbar } from "./components";
+import { Welcome,Navbar, Dock } from "./components";
 
 const App =()=>{
  
@@ -6,6 +6,7 @@ const App =()=>{
       <main>
        <Navbar />
        <Welcome />
+       <Dock />
       </main>
     );
  
